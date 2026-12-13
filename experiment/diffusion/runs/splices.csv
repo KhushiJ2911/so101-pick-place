@@ -1,0 +1,19 @@
+policy,seed,case,result,approach_mm,lift_mm,approach,close,lift,close_lift,transfer,through_lift
+dit,42,274,unstable grasp,18.4935012999749,2.957899624040915,success,unstable grasp,unstable grasp,unstable grasp,unstable grasp,success
+dit,42,195,unstable grasp,15.715965086420033,3.152645845354472,success,unstable grasp,unstable grasp,unstable grasp,unstable grasp,success
+dit,43,111,unstable grasp,20.752714503171866,26.070396795240388,success,unstable grasp,unstable grasp,unstable grasp,unstable grasp,success
+dit,43,122,unstable grasp,21.63832102497518,21.781855578441906,success,unstable grasp,unstable grasp,unstable grasp,unstable grasp,success
+dit,44,13,unstable grasp,9.294183946622006,4.153958496308353,success,unstable grasp,unstable grasp,unstable grasp,unstable grasp,success
+dit,44,157,placement or release,7.07975941414163,2.4308859828281904,success,placement or release,placement or release,success,placement or release,success
+dp,42,96,unstable grasp,16.785681175635435,1.5736948919671199,success,unstable grasp,unstable grasp,unstable grasp,unstable grasp,success
+dp,42,24,unstable grasp,18.254819270417304,1.2762537233226294,success,unstable grasp,unstable grasp,unstable grasp,unstable grasp,success
+dp,43,31,unstable grasp,19.319128377379652,1.8535604264004486,success,unstable grasp,unstable grasp,unstable grasp,unstable grasp,success
+dp,43,49,unstable grasp,18.60179608602863,2.9488096242517443,success,unstable grasp,no lift,no lift,unstable grasp,success
+dp,44,9,unstable grasp,11.123292072934323,1.2237439871183733,success,unstable grasp,unstable grasp,unstable grasp,unstable grasp,success
+dp,44,86,no lift,11.807020218653753,4.194265241495015,placement or release,placement or release,no lift,placement or release,no lift,placement or release
+flow,42,122,no lift,3.7498649435798117,4.6581102742456295,success,placement or release,no lift,placement or release,no lift,success
+flow,42,68,no lift,7.720885331660057,9.211615116326486,lost in transfer,success,no lift,success,no lift,success
+flow,43,98,unstable grasp,12.155894029421344,2.224919329332987,success,unstable grasp,unstable grasp,unstable grasp,unstable grasp,success
+flow,43,290,no lift,6.314761602266489,1.7278931979557435,placement or release,no lift,no lift,no lift,no lift,placement or release
+flow,44,274,unstable grasp,17.997021122154145,8.301876613902813,placement or release,unstable grasp,unstable grasp,no lift,unstable grasp,placement or release
+flow,44,169,no lift,24.420777311084045,6.695984664434566,success,no lift,no lift,no lift,no lift,success

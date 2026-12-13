@@ -13,11 +13,11 @@ METHOD = (SRC / "method.txt").read_text().strip()
 
 def main():
     parser = argparse.ArgumentParser(description=f"SO-101 / {METHOD}")
-    parser.add_argument("command", choices=["check", "eval", "reproduce", "full", "video"])
+    parser.add_argument("command", choices=["check", "eval", "reproduce", "full", "video", "lighting"])
     parser.add_argument("--runs", type=int, default=None, help="paired starts per checkpoint for eval")
     args = parser.parse_args()
-    if args.runs is not None and (args.command != "eval" or not 1 <= args.runs <= 300):
-        parser.error("--runs is for eval only and must be between 1 and 300")
+    if args.runs is not None and (args.command not in ("eval","lighting") or not 1 <= args.runs <= 300):
+        parser.error("--runs is for eval and lighting only and must be between 1 and 300")
     for key in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "LP_NUM_THREADS"):
         os.environ[key] = "1"
     os.environ.setdefault("MUJOCO_GL", "egl")
