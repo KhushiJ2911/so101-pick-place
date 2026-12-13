@@ -4,7 +4,9 @@ With 10 scripted demos, my camera-based ACT controller missed 14 of 300 starts. 
 
 [Two-minute video](assets/comparison.mp4) · [Same failed grasp, before and after](experiment/study/case34.mp4) · [Trial logs](experiment/study/results.md) · [Diffusion branch](https://github.com/KhushiJ2911/so101-pick-place/tree/diffusion)
 
-![Where the cube sits in the overhead RGB view during a pick](experiment/study/camera.png)
+![Two policies on the same start. The first loses the grasp, the RGB controller completes the pick.](assets/case34.gif)
+
+Both policies saw 50 demos. The left one knew the starting coordinates. The right one used a camera, longer action chunks and three models. I picked this example to show a failure. The table below covers every start.
 
 ## How to run
 
