@@ -40,7 +40,8 @@ def render():
                     draw = ImageDraw.Draw(frame)
                     def text(x,y,s,font=0,color="#f5f8fa"):
                         draw.text((x,y),s,font=fonts[font],fill=color)
-                    text(20,18,"SO-101   /   DIFFUSION U-NET                                     MUJOCO   +   LEROBOT",1)
+                    text(20,18,"SO-101   /   DIFFUSION U-NET",1)
+                    text(500,18,"MUJOCO   +   LEROBOT",1)
                     text(448,80,f"HELD-OUT START {i}    /    SEED 42")
                     text(448,118,f"{n} demos",2)
                     text(448,183,f"Cube height    {1000*h[t,2]:4.0f} mm",1)
