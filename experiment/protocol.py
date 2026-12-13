@@ -41,7 +41,21 @@ def check():
     assert len(paired) == 300
     assert sum(r["baseline"] == "success" for r in paired) == 189
     assert sum(r["result"] == "success" for r in paired) == 290
-    print("Verified 8,100 trials and 300 paired lighting records.")
+    with (LOG / "exposure.csv").open() as f:
+        records = list(csv.DictReader(f))
+    assert len(records) == 1200
+    for name, seed, noise, passed in (("lighting",691214,92000,290), ("uniform",691213,91000,295),
+                                      ("fresh_light",691216,94000,284), ("fresh_uniform",691215,93000,295)):
+        rows = [r for r in records if r["split"] == name]
+        rng = np.random.default_rng(seed)
+        pts = rng.uniform([.19,-.095],[.25,-.025],(300,2))
+        factors = rng.uniform(.60,1.,300) if "light" in name else np.ones(300)
+        assert [int(r["case"]) for r in rows] == list(range(300))
+        assert [int(r["noise"]) for r in rows] == list(range(noise,noise+300))
+        np.testing.assert_allclose([[float(r[k]) for k in ("x","y","light")] for r in rows],
+                                   np.column_stack((pts,factors)),rtol=0,atol=1e-12)
+        assert sum(r["result"] == "success" for r in rows) == passed
+    print("Verified 8,100 trials and 1,200 exposure records.")
 
 
 def rollout(agent, xy, noise, exposure=None, capture=None):
@@ -69,7 +83,7 @@ def rollout(agent, xy, noise, exposure=None, capture=None):
     return sim.score(history), np.asarray(history)
 
 
-def lighting(runs):
+def lighting(runs, split="paired"):
     import sim
     from diffusion.predict import Controller
     from vision.exposure import Exposure
@@ -78,31 +92,44 @@ def lighting(runs):
     lamps = [lamp for field in ("ambient", "diffuse", "specular")
              for lamp in (getattr(sim.m.vis.headlight, field), getattr(sim.m, "light_" + field))]
     initial = [lamp.copy() for lamp in lamps]
-    rng = np.random.default_rng(691214)
+    seed, noise = {"paired": (691214, 92000), "fresh_light": (691216, 94000),
+                   "fresh_uniform": (691215, 93000)}[split]
+    rng = np.random.default_rng(seed)
     pts = rng.uniform([.19, -.095], [.25, -.025], (300, 2))
     factors = rng.uniform(.60, 1., 300)
-    scores = [0, 0]
+    if split == "fresh_uniform":
+        factors.fill(1.)
+    paired = split == "paired"
+    variants = (None, exposure) if paired else (exposure,)
+    scores = [0] * len(variants)
     try:
-        with open("lighting.csv", "w") as f:
+        with open("lighting.csv" if paired else split + ".csv", "w") as f:
             out = csv.writer(f)
-            out.writerow(["case","x","y","light","noise","raw","corrected"])
+            out.writerow(["case","x","y","light","noise"] + (["raw"] if paired else []) + ["corrected"])
             for i, xy in enumerate(pts[:runs]):
                 for lamp, base in zip(lamps, initial):
                     lamp[:] = base*factors[i]
-                results = [rollout(agent, xy, 92000+i, exp)[0] for exp in (None, exposure)]
-                out.writerow([i, *xy, factors[i], 92000+i, *results])
+                results = [rollout(agent, xy, noise+i, exp)[0] for exp in variants]
+                out.writerow([i, *xy, factors[i], noise+i, *results])
                 for j, result in enumerate(results):
                     scores[j] += result == "success"
     finally:
         for lamp, base in zip(lamps, initial):
             lamp[:] = base
-    print(f"Raw {scores[0]}/{runs}, corrected {scores[1]}/{runs}")
+    if paired:
+        print(f"Raw {scores[0]}/{runs}, corrected {scores[1]}/{runs}")
+    else:
+        print(f"{split} corrected {scores[0]}/{runs}")
 
 
 def run(command, runs):
     if command == "video":
         from film import render
         return render()
+    if command == "confirm":
+        for split in ("fresh_light", "fresh_uniform"):
+            lighting(300, split)
+        return
     if command == "lighting":
         return lighting(runs or 300)
     if command == "reproduce":

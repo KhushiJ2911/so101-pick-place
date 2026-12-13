@@ -32,6 +32,7 @@ uv run run.py eval
 uv run run.py full        # replay the 8,100 trials with the supplied checkpoints
 uv run run.py reproduce   # collect demos, train 27 models, then run the full test
 uv run run.py lighting    # replay 300 positions with and without exposure correction
+uv run run.py confirm     # 300 new starts per lighting condition, corrected RGB
 uv run run.py video       # render the two-minute replay with FFmpeg and DejaVu Sans
 ```
 
@@ -46,6 +47,8 @@ Replacing just the approach fixed five of six sampled U-Net failures in [offline
 ## What happens when the light changes?
 
 I selected the 50-demo transformer trained with seed 42 for a separate test. It passed 295/300 nominal starts. With illumination scaled uniformly between 60% and 100%, it passed 189/300. I used the brightness of a fixed tabletop patch to [adjust each frame](experiment/vision/exposure.py). On the same positions with the same noise, the score rose to [290/300](experiment/diffusion/runs/lighting.csv). That rescued 102 picks and broke one. This paired replay measures a fix chosen after seeing the failures. It still falls short of my 292/300 target.
+
+On [two fresh sets](experiment/diffusion/runs/exposure.md) the frozen controller passed **295/300 under standard light** and **284/300 under randomized light**. I required 292/300 on each set. Fifteen of the 16 misses under randomized light made two-jaw contact but failed the lift criterion. The remaining pick failed placement or release. [All 1,200 exposure trials](experiment/diffusion/runs/exposure.csv)
 
 [MuJoCo SO-101 model license](LICENSE.model) · [Diffusion Policy](https://diffusion-policy.cs.columbia.edu/) · [LeRobot](https://github.com/huggingface/lerobot)
 

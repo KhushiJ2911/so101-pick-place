@@ -13,7 +13,7 @@ METHOD = (SRC / "method.txt").read_text().strip()
 
 def main():
     parser = argparse.ArgumentParser(description=f"SO-101 / {METHOD}")
-    parser.add_argument("command", choices=["check", "eval", "reproduce", "full", "video", "lighting"])
+    parser.add_argument("command", choices=["check", "eval", "reproduce", "full", "video", "lighting", "confirm"])
     parser.add_argument("--runs", type=int, default=None, help="paired starts per checkpoint for eval")
     args = parser.parse_args()
     if args.runs is not None and (args.command not in ("eval","lighting") or not 1 <= args.runs <= 300):
