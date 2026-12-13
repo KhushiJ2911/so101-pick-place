@@ -25,9 +25,11 @@ Intervals are per frozen controller and sampled positions. They exclude variatio
 
 ## Reproduction
 
-Run from the repository root after installing the main requirements. Use Linux with EGL. The ResNet experiment also needs the torchvision ImageNet V1 weights, downloaded automatically if available. The other experiments run offline. Training scripts reuse study checkpoints when present except for resnet.py. For a fresh run use a copy with the study .pt files removed. Scripts overwrite the corresponding CSVs.
+Run the commands below from a disposable copy of the act branch after uv sync --locked. Use Linux with EGL. The ResNet experiment also needs the torchvision ImageNet V1 weights, downloaded automatically if available. The other experiments run offline. Training scripts reuse study checkpoints when present except for resnet.py. For a fresh run use a copy with the study .pt files removed. Scripts overwrite the corresponding CSVs.
 
 ```bash
+source .venv/bin/activate
+cd experiment
 export PYTHONPATH=. OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MUJOCO_GL=egl
 python study/data.py
 python study/camera.py

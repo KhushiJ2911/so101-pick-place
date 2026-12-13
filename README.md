@@ -2,7 +2,7 @@
 
 With 10 scripted demos, my camera-based ACT controller missed 14 of 300 starts. With 25 it missed none. I then moved the cube into a 10 × 10 mm corner where earlier policies had struggled. The 25-demo controller missed one of 100 there.
 
-[Two-minute video](assets/comparison.mp4) · [Same failed grasp, before and after](experiment/study/case34.mp4) · [Trial logs](experiment/study/results.md) · [Diffusion branch](../../tree/diffusion)
+[Two-minute video](assets/comparison.mp4) · [Same failed grasp, before and after](experiment/study/case34.mp4) · [Trial logs](experiment/study/results.md) · [Diffusion branch](https://github.com/KhushiJ2911/so101-pick-place/tree/diffusion)
 
 ![Where the cube sits in the overhead RGB view during a pick](experiment/study/camera.png)
 
@@ -26,7 +26,7 @@ uv run run.py reproduce   # collect demos, train nine ACT models and evaluate
 uv run run.py video       # rebuild the original film with FFmpeg and DejaVu Sans
 ```
 
-Each run writes to a new directory under `outputs/act/`. For software rendering on a Linux machine with OSMesa, try `MUJOCO_GL=osmesa uv run run.py eval`.
+Each evaluation or training run writes to a new directory under `outputs/act/`. For software rendering on a Linux machine with OSMesa, try `MUJOCO_GL=osmesa uv run run.py eval`.
 
 ## What changed with more data?
 

@@ -44,9 +44,11 @@ Scores count autonomous first attempts under the original strict lift, placement
 
 ## Run locally
 
-From the repository root, install the main requirements and use Linux with EGL. The original ResNet baseline requires torchvision's ImageNet V1 weights. The new policies can run offline. The camera caches and policy weights are included. The commands below regenerate the study and overwrite matching outputs.
+Use a disposable copy of the act branch after uv sync --locked on Linux with EGL. The original ResNet baseline requires torchvision's ImageNet V1 weights. The new policies can run offline. The camera caches and policy weights are included. The commands below regenerate the study and overwrite matching outputs.
 
 ```bash
+source .venv/bin/activate
+cd experiment
 export PYTHONPATH=. OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 LP_NUM_THREADS=2 MUJOCO_GL=egl
 python vision/capture.py
 python vision/side.py
