@@ -52,3 +52,5 @@ The [video](assets/comparison.mp4) shows my first experiment. Those policies rec
 I'd use 25 demos for this fixed scene. The red cube is stationary and visible at reset. The next test I'd run is to nudge it after the first image and measure whether live feedback recovers the grasp.
 
 [Chunk length, resolution and corner tests](experiment/study/README.md) · [Learned RGB controller](experiment/vision/README.md) · [SO-101 model license](LICENSE.model)
+
+The arm comes from [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie/tree/main/robotstudio_so101). The [scene builder](experiment/sim.py) uses the collision geometry for rendering, adds the table, cube and goal, and sets the physics timestep to 2 ms. No mesh download or robot hardware is needed.
