@@ -48,3 +48,5 @@ Replacing just the approach fixed five of six sampled U-Net failures in [offline
 I selected the 50-demo transformer trained with seed 42 for a separate test. It passed 295/300 nominal starts. With illumination scaled uniformly between 60% and 100%, it passed 189/300. I used the brightness of a fixed tabletop patch to [adjust each frame](experiment/vision/exposure.py). On the same positions with the same noise, the score rose to [290/300](experiment/diffusion/runs/lighting.csv). That rescued 102 picks and broke one. This paired replay measures a fix chosen after seeing the failures. It still falls short of my 292/300 target.
 
 [MuJoCo SO-101 model license](LICENSE.model) · [Diffusion Policy](https://diffusion-policy.cs.columbia.edu/) · [LeRobot](https://github.com/huggingface/lerobot)
+
+The arm comes from [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie/tree/main/robotstudio_so101). The [scene builder](experiment/sim.py) uses the collision geometry for rendering, adds the table, cube and goal, and sets the physics timestep to 2 ms. No mesh download or robot hardware is needed.
