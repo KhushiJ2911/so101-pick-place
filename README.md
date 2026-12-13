@@ -23,6 +23,7 @@ uv run run.py eval
 ```bash
 uv run run.py full        # evaluate the supplied ensembles
 uv run run.py reproduce   # collect demos, train nine ACT models and evaluate
+uv run run.py baseline    # rerun the 40-position experiment in the film
 uv run run.py video       # rebuild the original film with FFmpeg and DejaVu Sans
 ```
 
@@ -44,7 +45,7 @@ Each column uses the same 300 uniformly sampled positions and one attempt per po
 
 All 14 ensemble failures came from the 10-demo model. Eleven made contact but missed the lift criterion, two failed placement or release, and one lost the cube in transit.
 
-The [video](assets/comparison.mp4) shows my first experiment. Those policies received the cube's exact starting coordinates and a clock. They scored [30, 36 and 36 out of 40](experiment/runs.csv). Replacing just the approach with the scripted trajectory fixed [16 of 18 failures](experiment/study/diagnosis.csv) in replay. That led me to test longer action chunks and camera localization.
+The [video](assets/comparison.mp4) shows my first experiment. Those policies received the cube's exact starting coordinates and a clock. At 10, 25 and 50 demos they scored [30, 36 and 36 out of 40](experiment/runs.csv). Replacing just the approach with the scripted trajectory fixed [16 of 18 failures](experiment/study/diagnosis.csv) in replay. That led me to test longer action chunks and camera localization.
 
 I'd use 25 demos for this fixed scene. The red cube is stationary and visible at reset. The next test I'd run is to nudge it after the first image and measure whether live feedback recovers the grasp.
 

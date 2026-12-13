@@ -21,6 +21,13 @@ def check():
 
 
 def run(command, runs):
+    if command == "baseline":
+        # Fresh subprocesses keep the simulator and training RNG separate.
+        import subprocess
+        import sys
+        for script in ("sim.py", "train.py", "evaluate.py"):
+            subprocess.run([sys.executable, script], check=True)
+        return
     if command == "video":
         runpy.run_module("video", run_name="__main__")
         return
