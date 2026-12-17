@@ -1,0 +1,11 @@
+demos,training_seed,trial_id,original,expert_result,preclose_error_mm,approach,closure_lift,transfer,through_lift
+10,42,2,missed grasp,success,22.09016712993274,success,missed grasp,missed grasp,success
+10,42,13,missed grasp,success,33.11092284305152,missed grasp,missed grasp,missed grasp,success
+10,42,16,insufficient lift,success,19.512117902751683,missed grasp,success,insufficient lift,success
+10,42,28,insufficient lift,success,16.666093161315672,success,insufficient lift,insufficient lift,success
+10,42,30,insufficient lift,success,20.513797367033025,success,missed grasp,insufficient lift,success
+10,42,36,missed grasp,success,16.91763923786326,missed grasp,success,missed grasp,success
+25,42,146,placement or release,success,4.294793912974827,success,success,placement or release,success
+50,42,43,insufficient lift,success,20.497858513604804,success,missed grasp,insufficient lift,success
+50,42,243,insufficient lift,success,19.961446486904904,success,missed grasp,insufficient lift,success
+50,42,290,insufficient lift,success,20.69945642154824,success,missed grasp,insufficient lift,success

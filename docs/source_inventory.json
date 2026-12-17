@@ -1,0 +1,403 @@
+[
+  {
+    "path": "experiment/evaluate.py",
+    "lines": 56,
+    "description": null,
+    "functions": [
+      "load",
+      "rollout",
+      "wilson"
+    ]
+  },
+  {
+    "path": "experiment/full/__init__.py",
+    "lines": 1,
+    "description": "Full-mesh SO-101 experiment. Legacy modules are never imported here.",
+    "functions": []
+  },
+  {
+    "path": "experiment/full/analysis.py",
+    "lines": 109,
+    "description": "Generate aggregate tables and diagnostic interventions from saved autonomous trials.",
+    "functions": [
+      "diagnose",
+      "report"
+    ]
+  },
+  {
+    "path": "experiment/full/pipeline.py",
+    "lines": 289,
+    "description": "Collection, LeRobot ACT training, autonomous evaluation and integrity checks.",
+    "functions": [
+      "write_json",
+      "digest",
+      "ensure_version",
+      "smoke",
+      "collect",
+      "policy",
+      "train",
+      "load",
+      "rollout",
+      "evaluate",
+      "wilson",
+      "summarize"
+    ]
+  },
+  {
+    "path": "experiment/full/readme.py",
+    "lines": 160,
+    "description": "Build the short submission README from canonical measured results.",
+    "functions": [
+      "write_readme"
+    ]
+  },
+  {
+    "path": "experiment/full/sim.py",
+    "lines": 189,
+    "description": "Official SO-101 plus task objects. All robot dynamics remain upstream defaults.",
+    "functions": [
+      "fingerprint",
+      "build",
+      "Sim",
+      "score",
+      "render_options",
+      "Camera",
+      "centroid",
+      "verify_assets"
+    ]
+  },
+  {
+    "path": "experiment/full/verify.py",
+    "lines": 101,
+    "description": "Verify assets, unchanged robot dynamics, contact identities and saved experiment records.",
+    "functions": [
+      "verify"
+    ]
+  },
+  {
+    "path": "experiment/full/video.py",
+    "lines": 240,
+    "description": "120-second presentation made only from recorded full-model physics rollouts.",
+    "functions": [
+      "font",
+      "text",
+      "canvas",
+      "set_presentation",
+      "make_video"
+    ]
+  },
+  {
+    "path": "experiment/plot.py",
+    "lines": 29,
+    "description": "Plot the same 40 test starts on common axes.",
+    "functions": [
+      "text"
+    ]
+  },
+  {
+    "path": "experiment/protocol.py",
+    "lines": 49,
+    "description": "Camera ACT is the main experiment. The video replays the earlier state baseline.",
+    "functions": [
+      "check",
+      "run"
+    ]
+  },
+  {
+    "path": "experiment/sim.py",
+    "lines": 116,
+    "description": null,
+    "functions": [
+      "ik",
+      "script",
+      "reset",
+      "step",
+      "trace",
+      "score",
+      "positions",
+      "tests"
+    ]
+  },
+  {
+    "path": "experiment/study/camera.py",
+    "lines": 58,
+    "description": "Overhead RGB camera. No simulator object measurements enter the image features.",
+    "functions": [
+      "renderer",
+      "image",
+      "reduce",
+      "feature",
+      "observe"
+    ]
+  },
+  {
+    "path": "experiment/study/chart.py",
+    "lines": 41,
+    "description": "Paired evaluation summary from raw runs.",
+    "functions": [
+      "label"
+    ]
+  },
+  {
+    "path": "experiment/study/confirm.py",
+    "lines": 61,
+    "description": "Fixed uniform test set, paired across prespecified candidates, independent of dev.",
+    "functions": [
+      "points",
+      "load",
+      "confirm"
+    ]
+  },
+  {
+    "path": "experiment/study/corner.py",
+    "lines": 28,
+    "description": "Post-hoc challenge based on the cluster of errors in the low-X low-Y corner.",
+    "functions": [
+      "inspect"
+    ]
+  },
+  {
+    "path": "experiment/study/data.py",
+    "lines": 37,
+    "description": null,
+    "functions": [
+      "collect",
+      "fresh"
+    ]
+  },
+  {
+    "path": "experiment/study/diagnose.py",
+    "lines": 41,
+    "description": "Offline fault isolation only. Expert interventions never contribute to policy scores.",
+    "functions": [
+      "gripper",
+      "replay"
+    ]
+  },
+  {
+    "path": "experiment/study/replay.py",
+    "lines": 55,
+    "description": "Side-by-side held-out development case 34 at half speed.",
+    "functions": []
+  },
+  {
+    "path": "experiment/study/report.py",
+    "lines": 81,
+    "description": "Validate every paired start and summarize the study from raw CSVs.",
+    "functions": [
+      "read",
+      "check"
+    ]
+  },
+  {
+    "path": "experiment/study/resnet.py",
+    "lines": 94,
+    "description": "Camera feedback ACT with a frozen ImageNet backbone and cached training features.",
+    "functions": [
+      "Cache",
+      "transform",
+      "policy",
+      "cache",
+      "train",
+      "test"
+    ]
+  },
+  {
+    "path": "experiment/study/run.py",
+    "lines": 112,
+    "description": "ACT ablations. Execute from the repository root with PYTHONPATH=.",
+    "functions": [
+      "config",
+      "model",
+      "fit",
+      "evaluate",
+      "job"
+    ]
+  },
+  {
+    "path": "experiment/study/stress.py",
+    "lines": 16,
+    "description": "Independent validation at nominal lighting and a dimmer scene.",
+    "functions": [
+      "stress"
+    ]
+  },
+  {
+    "path": "experiment/train.py",
+    "lines": 46,
+    "description": null,
+    "functions": [
+      "policy",
+      "env",
+      "fit"
+    ]
+  },
+  {
+    "path": "experiment/verify.py",
+    "lines": 32,
+    "description": "Check the submitted dataset, scoring and paired comparison without training.",
+    "functions": []
+  },
+  {
+    "path": "experiment/video.py",
+    "lines": 96,
+    "description": "Render exactly 120 seconds from verified policy replays.",
+    "functions": [
+      "label",
+      "base",
+      "card"
+    ]
+  },
+  {
+    "path": "experiment/vision/capture.py",
+    "lines": 22,
+    "description": null,
+    "functions": [
+      "capture"
+    ]
+  },
+  {
+    "path": "experiment/vision/chart.py",
+    "lines": 37,
+    "description": null,
+    "functions": [
+      "text"
+    ]
+  },
+  {
+    "path": "experiment/vision/checklight.py",
+    "lines": 32,
+    "description": null,
+    "functions": [
+      "changed",
+      "test"
+    ]
+  },
+  {
+    "path": "experiment/vision/compare.py",
+    "lines": 7,
+    "description": "Compare the same fixed models on disjoint matched starts.",
+    "functions": []
+  },
+  {
+    "path": "experiment/vision/controller.py",
+    "lines": 44,
+    "description": "Camera-to-action interface. Inputs are measured radians and 128x128 RGB arrays.",
+    "functions": [
+      "VisualACT"
+    ]
+  },
+  {
+    "path": "experiment/vision/exposure.py",
+    "lines": 17,
+    "description": "Exposure compensation using the same fixed tabletop patch at reset.",
+    "functions": [
+      "level",
+      "Exposure"
+    ]
+  },
+  {
+    "path": "experiment/vision/locked.py",
+    "lines": 18,
+    "description": "Second sample for the single overhead controller. Three disjoint batches.",
+    "functions": [
+      "locked"
+    ]
+  },
+  {
+    "path": "experiment/vision/native.py",
+    "lines": 32,
+    "description": "Compute learned spatial softmax at native resolution via color sufficient statistics.",
+    "functions": [
+      "summarize",
+      "Native"
+    ]
+  },
+  {
+    "path": "experiment/vision/replay.py",
+    "lines": 71,
+    "description": "Verify development case 20 and show the camera decisions at half speed.",
+    "functions": [
+      "record",
+      "video"
+    ]
+  },
+  {
+    "path": "experiment/vision/results.py",
+    "lines": 89,
+    "description": "Rebuild results directly from per-episode records without training.",
+    "functions": [
+      "fresh",
+      "check"
+    ]
+  },
+  {
+    "path": "experiment/vision/side.py",
+    "lines": 32,
+    "description": null,
+    "functions": [
+      "side"
+    ]
+  },
+  {
+    "path": "experiment/vision/single.py",
+    "lines": 6,
+    "description": null,
+    "functions": []
+  },
+  {
+    "path": "experiment/vision/sweep.py",
+    "lines": 19,
+    "description": null,
+    "functions": [
+      "ready"
+    ]
+  },
+  {
+    "path": "experiment/vision/test_rgb.py",
+    "lines": 102,
+    "description": null,
+    "functions": [
+      "top",
+      "load",
+      "starts",
+      "run"
+    ]
+  },
+  {
+    "path": "experiment/vision/train_rgb.py",
+    "lines": 100,
+    "description": "Learn spatial attention from demonstrations using only action imitation loss.",
+    "functions": [
+      "preprocess",
+      "Spatial",
+      "Compact",
+      "input_fn",
+      "make",
+      "encode",
+      "fit"
+    ]
+  },
+  {
+    "path": "experiment/vision/validate.py",
+    "lines": 17,
+    "description": "Check the live ensemble with new starts and a paired lighting shift.",
+    "functions": [
+      "validate"
+    ]
+  },
+  {
+    "path": "experiment/vision/verify.py",
+    "lines": 33,
+    "description": "Verify native pooling and the public RGB inference interface on three logged trials.",
+    "functions": []
+  },
+  {
+    "path": "experiment/vision/views.py",
+    "lines": 19,
+    "description": "Build a camera comparison from captured training frames.",
+    "functions": [
+      "label"
+    ]
+  }
+]

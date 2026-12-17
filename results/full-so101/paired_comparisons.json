@@ -1,0 +1,23 @@
+[
+  {
+    "from_demos": 10,
+    "to_demos": 25,
+    "gains": 73,
+    "losses": 1,
+    "mcnemar_exact_p": 7.940933880509066e-21
+  },
+  {
+    "from_demos": 25,
+    "to_demos": 50,
+    "gains": 1,
+    "losses": 3,
+    "mcnemar_exact_p": 0.625
+  },
+  {
+    "from_demos": 10,
+    "to_demos": 50,
+    "gains": 70,
+    "losses": 0,
+    "mcnemar_exact_p": 1.6940658945086007e-21
+  }
+]

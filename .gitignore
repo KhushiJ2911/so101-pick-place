@@ -1,3 +1,12 @@
 .venv/
 __pycache__/
 outputs/
+*.pyc
+.cache/
+results/smoke-*/
+results/train-smoke/
+*.pending.mp4
+*.pending.gif
+# Personal interview preparation stays local.
+INTERVIEW_NOTES.md
+FINAL_REPORT.md

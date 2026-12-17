@@ -1,0 +1,11 @@
+{
+  "population": "seed 42, three demo counts on paired test positions",
+  "attempts": 900,
+  "failures": 77,
+  "categories": {
+    "missed grasp": 33,
+    "insufficient lift": 36,
+    "lost in transport": 4,
+    "placement or release": 4
+  }
+}

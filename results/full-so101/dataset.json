@@ -1,0 +1,58 @@
+{
+  "environment": "73936df3b712d09b516b5086d0a7044e1601b427150642ea89a201885f9db6cf",
+  "upstream": "3abca2e302625cec9429c49806121ea2855cef81",
+  "seed": 1802911,
+  "attempted": 50,
+  "successful": 50,
+  "success_rate": 1.0,
+  "sha256": "71e78770bb915690638742de16f370686238a529b627257d0e9769617deb9c6c",
+  "shapes": {
+    "q": [
+      50,
+      110,
+      6
+    ],
+    "u": [
+      50,
+      110,
+      6
+    ],
+    "h": [
+      50,
+      110,
+      6
+    ],
+    "physics": [
+      50,
+      110,
+      13
+    ],
+    "poses": [
+      50,
+      110,
+      3
+    ],
+    "xy": [
+      50,
+      2
+    ],
+    "rgb": [
+      50,
+      128,
+      128,
+      3
+    ],
+    "feature": [
+      50,
+      2
+    ],
+    "episode_offsets": [
+      51
+    ]
+  },
+  "alignment": "q[t] measured before u[t]; physics[t] and h[t] measured after u[t]",
+  "observation": "six measured joints + initial RGB red-mask centroid; no object state in policy",
+  "subset": "nested first 10, first 25, first 50 successful demos",
+  "command_hz": 20,
+  "timestep": 0.002
+}

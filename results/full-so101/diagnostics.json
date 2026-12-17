@@ -1,0 +1,14 @@
+{
+  "split": "test",
+  "selection": "first 6 failures per seed-42 demo-count controller in case order (at most 18)",
+  "failures_examined": 10,
+  "expert_successes": 10,
+  "rescued": {
+    "approach": 7,
+    "closure_lift": 3,
+    "transfer": 0,
+    "through_lift": 10
+  },
+  "median_preclose_mm": 20.229652500254854,
+  "interpretation": "Offline interventions overlap and change later states. They are not autonomous successes or isolated joint causes."
+}

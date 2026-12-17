@@ -1,0 +1,24 @@
+{
+  "environment": "73936df3b712d09b516b5086d0a7044e1601b427150642ea89a201885f9db6cf",
+  "dataset_sha256": "71e78770bb915690638742de16f370686238a529b627257d0e9769617deb9c6c",
+  "demos": 25,
+  "seed": 44,
+  "steps": 2000,
+  "chunk": 22,
+  "batch_size": 32,
+  "observation": "initial_rgb_centroid_and_measured_joints",
+  "architecture": {
+    "dim_model": 64,
+    "dim_feedforward": 128,
+    "n_heads": 4,
+    "n_encoder_layers": 2,
+    "n_decoder_layers": 1,
+    "use_vae": false,
+    "dropout": 0
+  },
+  "wall_seconds": 18.185302563000732,
+  "training_code_sha256": "aab072acd3ff04e1bd00da6a3866dc11a0a706f9329ff34d6569d3a4046efdcb",
+  "torch_version": "2.15.0+cu132",
+  "numpy_version": "2.2.6",
+  "checkpoint_selection": "final fixed update; no test-set selection"
+}

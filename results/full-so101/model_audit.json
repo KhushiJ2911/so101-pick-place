@@ -1,0 +1,259 @@
+{
+  "environment": "73936df3b712d09b516b5086d0a7044e1601b427150642ea89a201885f9db6cf",
+  "upstream": "3abca2e302625cec9429c49806121ea2855cef81",
+  "mesh_count": 18,
+  "actuator_count": 6,
+  "joints": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll",
+    "gripper"
+  ],
+  "joint_ranges": [
+    [
+      -1.91986,
+      1.91986
+    ],
+    [
+      -1.7453293,
+      1.7453293
+    ],
+    [
+      -1.69,
+      1.69
+    ],
+    [
+      -1.658063,
+      1.658063
+    ],
+    [
+      -2.7438473,
+      2.8412063
+    ],
+    [
+      -0.174533,
+      1.7453292
+    ]
+  ],
+  "gains": [
+    [
+      998.22,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      998.22,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      998.22,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      998.22,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      998.22,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      998.22,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "jaw_geometries": [
+    {
+      "id": 25,
+      "body": "gripper",
+      "name": "",
+      "group": 3,
+      "mesh_id": -1
+    },
+    {
+      "id": 26,
+      "body": "gripper",
+      "name": "fixed_jaw_box1",
+      "group": 3,
+      "mesh_id": -1
+    },
+    {
+      "id": 27,
+      "body": "gripper",
+      "name": "fixed_jaw_box2",
+      "group": 3,
+      "mesh_id": -1
+    },
+    {
+      "id": 28,
+      "body": "gripper",
+      "name": "fixed_jaw_sph_tip1",
+      "group": 3,
+      "mesh_id": -1
+    },
+    {
+      "id": 29,
+      "body": "gripper",
+      "name": "fixed_jaw_sph_tip2",
+      "group": 3,
+      "mesh_id": -1
+    },
+    {
+      "id": 30,
+      "body": "gripper",
+      "name": "fixed_jaw_sph_tip3",
+      "group": 3,
+      "mesh_id": -1
+    },
+    {
+      "id": 31,
+      "body": "gripper",
+      "name": "",
+      "group": 4,
+      "mesh_id": 15
+    },
+    {
+      "id": 32,
+      "body": "gripper",
+      "name": "fixed_jaw_box3",
+      "group": 3,
+      "mesh_id": -1
+    },
+    {
+      "id": 33,
+      "body": "gripper",
+      "name": "fixed_jaw_box4",
+      "group": 3,
+      "mesh_id": -1
+    },
+    {
+      "id": 34,
+      "body": "gripper",
+      "name": "fixed_jaw_box5",
+      "group": 3,
+      "mesh_id": -1
+    },
+    {
+      "id": 35,
+      "body": "gripper",
+      "name": "fixed_jaw_box6",
+      "group": 3,
+      "mesh_id": -1
+    },
+    {
+      "id": 36,
+      "body": "gripper",
+      "name": "fixed_jaw_box7",
+      "group": 3,
+      "mesh_id": -1
+    },
+    {
+      "id": 43,
+      "body": "moving_jaw_so101_v1",
+      "name": "",
+      "group": 4,
+      "mesh_id": 16
+    },
+    {
+      "id": 44,
+      "body": "moving_jaw_so101_v1",
+      "name": "",
+      "group": 4,
+      "mesh_id": 17
+    },
+    {
+      "id": 45,
+      "body": "moving_jaw_so101_v1",
+      "name": "moving_jaw_box1",
+      "group": 3,
+      "mesh_id": -1
+    },
+    {
+      "id": 46,
+      "body": "moving_jaw_so101_v1",
+      "name": "moving_jaw_sph_tip1",
+      "group": 3,
+      "mesh_id": -1
+    },
+    {
+      "id": 47,
+      "body": "moving_jaw_so101_v1",
+      "name": "moving_jaw_sph_tip2",
+      "group": 3,
+      "mesh_id": -1
+    },
+    {
+      "id": 48,
+      "body": "moving_jaw_so101_v1",
+      "name": "moving_jaw_sph_tip3",
+      "group": 3,
+      "mesh_id": -1
+    },
+    {
+      "id": 49,
+      "body": "moving_jaw_so101_v1",
+      "name": "moving_jaw_box2",
+      "group": 3,
+      "mesh_id": -1
+    },
+    {
+      "id": 50,
+      "body": "moving_jaw_so101_v1",
+      "name": "moving_jaw_box3",
+      "group": 3,
+      "mesh_id": -1
+    }
+  ],
+  "successes": 15,
+  "attempts": 15,
+  "wall_seconds": 7.543656219000695
+}

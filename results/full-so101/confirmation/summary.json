@@ -1,0 +1,77 @@
+[
+  {
+    "demos": 10,
+    "training_seed": 42,
+    "successes": 234,
+    "trials": 300,
+    "rate": 0.78,
+    "ci95": [
+      0.7297473820840871,
+      0.8231725540301672
+    ],
+    "failures": {
+      "insufficient lift": 26,
+      "missed grasp": 36,
+      "placement or release": 2,
+      "lost in transport": 2
+    },
+    "region": {
+      "edge": {
+        "successes": 80,
+        "trials": 115
+      },
+      "interior": {
+        "successes": 154,
+        "trials": 185
+      }
+    }
+  },
+  {
+    "demos": 25,
+    "training_seed": 42,
+    "successes": 299,
+    "trials": 300,
+    "rate": 0.9966666666666667,
+    "ci95": [
+      0.9813633063054688,
+      0.9994113422781488
+    ],
+    "failures": {
+      "missed grasp": 1
+    },
+    "region": {
+      "edge": {
+        "successes": 114,
+        "trials": 115
+      },
+      "interior": {
+        "successes": 185,
+        "trials": 185
+      }
+    }
+  },
+  {
+    "demos": 50,
+    "training_seed": 42,
+    "successes": 296,
+    "trials": 300,
+    "rate": 0.9866666666666667,
+    "ci95": [
+      0.9662244697474673,
+      0.9948030382606412
+    ],
+    "failures": {
+      "insufficient lift": 4
+    },
+    "region": {
+      "edge": {
+        "successes": 111,
+        "trials": 115
+      },
+      "interior": {
+        "successes": 185,
+        "trials": 185
+      }
+    }
+  }
+]
