@@ -212,7 +212,7 @@ def make_video(out):
     # 110–120: measured conclusion and the next experiment.
     best=max(primary,key=lambda r:r['rate'])
     img=canvas('What this experiment establishes','Fixed red cube and target  |  scripted demos  |  limited workspace  |  simulation only')
-    text(img,(55,145),f"Best observed: {best['demos']} demos, {best['successes']}/{best['trials']} trials.",39,GREEN,True)
+    text(img,(55,145),f"Seed 42 best: {best['demos']} demos, {best['successes']}/{best['trials']} trials.",39,GREEN,True)
     extra=[r['rate'] for r in summary if r['demos']==50]
     if len(extra)==3:
         text(img,(55,230),f'50 demos across 3 seeds: {100*np.mean(extra):.1f}% mean, {100*np.std(extra,ddof=1):.1f} pp SD.',30)

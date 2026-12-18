@@ -61,3 +61,5 @@ physical reset/replay checks. These controls check the metric implementation; on
 rollouts contribute to measured policy performance.
 
 No old numerical result is assumed to be evidence for the restored model.
+
+[Executed checks and clean-checkout validation](VALIDATION.md).
