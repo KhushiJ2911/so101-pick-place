@@ -7,10 +7,13 @@ Everything runs on a laptop CPU; no hardware or paid compute is needed.
 
 ## Demo
 
-![SO-101 scripted expert demonstration, labeled in the preview](assets/demo.gif)
+**[Watch the full two-minute video: successes and failures](assets/comparison.mp4)**
 
-[Watch the two-minute video](assets/comparison.mp4). It shows the expert, matched autonomous
-rollouts, genuine failures and measured results. Selected examples and playback speeds are labeled.
+[![Same held-out start: the 10-demo policy fails while the 25- and 50-demo policies succeed](assets/demo.gif)](assets/comparison.mp4)
+
+The preview shows autonomous policies on the same start. In the full film, **0:35–1:10** compares
+10/25/50-demo policies, and **1:10–1:35** replays genuine grasp, lift, transport and release failures.
+Expert demonstrations, selected examples and playback speeds are labeled.
 
 ## Results
 

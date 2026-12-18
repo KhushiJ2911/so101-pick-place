@@ -1,5 +1,5 @@
 {
-  "source_sha256": "1e63745bd2e0a24dea84c620edce5fb016a1372520dfe5116d64966753d3308f",
+  "source_sha256": "eb29a47677ce68110a0d4dbe7aff82e1ec6768595500e6581f897510c98a3479",
   "test_manifest_sha256": "975eef79e4944739d68f02301d631e1dbc6f95db1ef3fd1ac2ef3a95c866d692",
   "primary_sha256": {
     "10": "a27cce17b577454d1dbac248d63007feae2c2f149643407ce54948eb0ae1dd07",
@@ -7,5 +7,6 @@
     "50": "58899eb7002877ddec96ff3f202a479cd7fd94e9c9032d52cb74a5be35557f29"
   },
   "mp4_sha256": "488752906ae40fd8c6a9bfdfeb0723e95f8ac97aa2c2870dc3d3aecf5604d878",
-  "gif_sha256": "4bd21b5a8a8302d9e3228096a98829479e3c65e9f7c452fcf94d6199ecc97e40"
+  "gif_sha256": "b7a366dd097bca3be8aa72ea62c93eb5003653c59a28d5a4bbc876cc51c26de7",
+  "preview": "35\u201346 seconds: matched autonomous comparison, case 2"
 }

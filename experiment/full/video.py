@@ -225,9 +225,9 @@ def make_video(out):
     text(img,(55,620),'Code, checkpoints and every trial: github.com/KhushiJ2911/so101-pick-place',22,MUTED)
     hold(img,10)
     proc.stdin.close();assert proc.wait()==0;assert total==120*FPS,total
-    # A short optimized preview of the same expert; source and speed stay labeled.
-    subprocess.run(['ffmpeg','-loglevel','error','-y','-ss','8','-t','5.5','-i',str(pending),
-        '-filter_complex','fps=10,scale=640:-1:flags=lanczos,split[a][b];[a]palettegen[p];[b][p]paletteuse',
+    # Preview the matched autonomous success/failure comparison; retain the speed and outcome labels.
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-ss','35','-t','11','-i',str(pending),
+        '-filter_complex','fps=10,scale=960:-1:flags=lanczos,split[a][b];[a]palettegen[p];[b][p]paletteuse',
         str(gif_pending)],check=True)
     probe=json.loads(subprocess.check_output(['ffprobe','-v','quiet','-show_format','-show_streams','-of','json',str(pending)]))
     write_json(out/'video_probe.json',probe)
